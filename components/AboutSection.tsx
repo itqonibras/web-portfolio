@@ -2,6 +2,43 @@ import { AnimatedSection } from "@/components/AnimatedSection"
 import { StaggeredAnimation } from "@/components/StaggeredAnimation"
 import { technologies } from "@/data/technologies"
 
+import { FaReact, FaGit, FaNodeJs, FaDocker, FaJava, FaPython } from "react-icons/fa";
+import { DiDjango } from "react-icons/di";
+import {
+  SiFigma,
+  SiFlutter,
+  SiSpringboot,
+  SiNextdotjs,
+  SiThymeleaf,
+  SiTailwindcss,
+  SiPostgresql,
+  SiDart,
+  SiJavascript,
+  SiTypescript,
+  SiFirebase,
+} from "react-icons/si";
+
+export const iconMap: Record<string, React.ReactElement> = {
+  SiFigma: <SiFigma />,
+  SiFlutter: <SiFlutter />,
+  FaReact: <FaReact />,
+  SiSpringboot: <SiSpringboot />,
+  DiDjango: <DiDjango />,
+  FaGit: <FaGit />,
+  SiNextdotjs: <SiNextdotjs />,
+  FaNodeJs: <FaNodeJs />,
+  SiThymeleaf: <SiThymeleaf />,
+  FaDocker: <FaDocker />,
+  SiTailwindcss: <SiTailwindcss />,
+  SiPostgresql: <SiPostgresql />,
+  FaJava: <FaJava />,
+  FaPython: <FaPython />,
+  SiDart: <SiDart />,
+  SiJavascript: <SiJavascript />,
+  SiTypescript: <SiTypescript />,
+  SiFirebase: <SiFirebase />
+};
+
 export function AboutSection() {
   return (
     <section id="about" className="py-20 px-4">
@@ -32,7 +69,7 @@ export function AboutSection() {
           <AnimatedSection animation="slideLeft" delay={0.2} className="order-1 md:order-2 flex justify-center">
             <div className="relative">
               <div className="w-80 h-80 rounded-full overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-700 dark:to-gray-800">
-                <img src="/placeholder.svg?height=320&width=320" alt="Nibras Itqon Ihsani" className="w-full h-full object-cover"/>
+                <img src="/my-photo.png" alt="Nibras Itqon Ihsani" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gray-900 dark:bg-gray-100 rounded-full flex items-center justify-center">
                 <span className="text-2xl">👋</span>
@@ -46,7 +83,9 @@ export function AboutSection() {
             <StaggeredAnimation staggerDelay={0.05} animation="scaleUp" className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
               {technologies.map((tech, index) => (
                 <div key={index} className="group flex flex-col items-center p-4 rounded-2xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="text-3xl mb-2 group-hover:scale-110 transition-transform duration-300">{tech.icon}</div>
+                  <div className="text-3xl mb-2 group-hover:scale-110 transition-transform duration-300">
+                    {iconMap[tech.iconKey]}
+                  </div>
                   <span className="text-sm font-medium text-center">{tech.name}</span>
                 </div>
               ))}
