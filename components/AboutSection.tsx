@@ -50,14 +50,17 @@ export function AboutSection() {
           <AnimatedSection animation="slideRight" className="order-2 md:order-1">
             <div className="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
               <h3 className="text-2xl font-bold mb-4">Hello! I'm Nibras</h3>
-              <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                I'm an Information Systems student with a passion for creating digital experiences that matter. My
-                journey in technology spans across full-stack development and UI/UX design, where I love bringing
-                ideas to life through clean code and thoughtful design.
+              <p>
+                I'm an Information Systems student at Universitas Indonesia with a passion for building meaningful digital products through full-stack development and UI/UX design.
               </p>
               <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                When I'm not coding, you can find me exploring new technologies, contributing to open-source
-                projects, or designing user interfaces that prioritize both aesthetics and functionality.
+                I believe great products combine clean code with thoughtful design, delivering not just functionality, but a lasting experience.
+              </p>
+              <p>
+                I’ve built apps using Flutter, Spring, and Django, and contributed to projects at Ristek Fasilkom UI, learning how to blend creativity and engineering in every solution.
+              </p>
+              <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                For me, creating digital products is about more than solving problems, it's about crafting experiences that resonate.
               </p>
               <div className="space-y-2">
                 <p><strong>Education:</strong> Information Systems Student</p>
