@@ -12,12 +12,12 @@ interface ProjectModalProps {
 export function ProjectModal({ project, onClose }: ProjectModalProps) {
   return (
     <Dialog open={!!project} onOpenChange={onClose}>
-      <DialogContent className="max-w-2xl rounded-3xl">
-        <DialogHeader>
+      <DialogContent className="max-w-2xl max-h-[80vh] rounded-3xl flex flex-col p-0 gap-0">
+        <DialogHeader className="px-6 py-4 border-b border-gray-200 dark:border-gray-700 flex-shrink-0">
           <DialogTitle className="text-2xl font-bold">{project?.title}</DialogTitle>
         </DialogHeader>
         {project && (
-          <div className="space-y-6">
+          <div className="flex-1 overflow-y-auto px-6 py-4 space-y-6 scrollbar-thin scrollbar-thumb-gray-300 dark:scrollbar-thumb-gray-600 scrollbar-track-transparent">
             {project.image && (
               <img src={project.image || "/placeholder.svg"} alt={project.title} className="w-full aspect-video object-cover rounded-2xl" />
             )}
@@ -30,7 +30,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 ))}
               </div>
             </div>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3 pb-2">
               {project.links.github && (
                 <Button variant="outline" className="rounded-full bg-white text-gray-900 border-gray-300 hover:bg-gray-50 dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 dark:hover:bg-gray-700" asChild>
                   <a href={project.links.github} target="_blank" rel="noopener noreferrer">
