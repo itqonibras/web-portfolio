@@ -21,7 +21,7 @@ export function Header({
     <header className="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-700">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <div className="text-2xl font-bold">Nibras</div>
+          <div className="text-2xl font-bold">itqonibras</div>
           <nav className="hidden md:flex space-x-8">
             <button onClick={() => scrollToSection("home")} className="hover:text-gray-600 dark:hover:text-gray-300 transition-colors">Home</button>
             <button onClick={() => scrollToSection("about")} className="hover:text-gray-600 dark:hover:text-gray-300 transition-colors">About</button>
